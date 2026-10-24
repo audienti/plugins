@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Add the independently versioned Audienti methodology plugin after its source repository is published.
+- Update Signal Research wording to distinguish observable signals from inferred pain and buying roles.
+
+
 All notable changes to this repository will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).

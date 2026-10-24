@@ -23,7 +23,7 @@
         "source": "github",
         "repo": "audienti/signal-research"
       },
-      "description": "Turn an outbound idea into ranked target companies and likely buyers.",
+      "description": "Find sourced signals and relevant people, with separate company fit and minimal person research.",
       "category": "Sales"
     },
     {
@@ -87,6 +87,15 @@
         "repo": "audienti/sales-sheet-builder"
       },
       "description": "Build compressed, differentiated B2B sales sheets with separate internal research workbooks.",
+      "category": "Sales"
+    },
+    {
+      "name": "audienti-methodology",
+      "source": {
+        "source": "github",
+        "repo": "audienti/audienti-methodology"
+      },
+      "description": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
       "category": "Sales"
     }
   ]
