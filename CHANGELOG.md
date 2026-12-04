@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-12-04 — Standard plugin cleanup and GrokBot marketplace support
+
+- Added `.grok-plugin/marketplace.json` with pinned 40-character commit SHAs and `.grok-plugin/plugin.json` across all 16 standard plugins, plus `scripts/sync_grok_shas.py` and 3-way validation in `scripts/validate_marketplace.py`.
+- Added `offer-research` (`audienti/offer-research`), replacing `sales-sheet-builder`.
+- Updated `getting-started` (`audienti/getting-started` 0.2.0) for live Audienti (`app.audienti.com`) and split it into `getting-started` + `agent-capability-inventory`.
+- Restored `linkedin-pain-finder` now that `audienti/linkedin-pain-finder` is public.
+- Removed retired/superseded plugins: `sales-sheet-builder`, `prospect-planning`, `prospect-cadence`, and legacy `audienti`.
+
 ## 2026-11-05 — Remove exo
 
 - Remove the `exo` plugin from the Codex catalog. Exo was the first attempt to replace V10 and is no longer used; Exora replaced it.

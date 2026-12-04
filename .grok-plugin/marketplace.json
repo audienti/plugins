@@ -1,0 +1,283 @@
+{
+  "name": "audienti",
+  "description": "Official Audienti plugin marketplace for go-to-market and engineering workflows.",
+  "owner": {
+    "name": "Audienti"
+  },
+  "plugins": [
+    {
+      "name": "getting-started",
+      "description": "Onboard a connected agent to Audienti: inventory and report its own capabilities, introduce itself, and propose a premise-backed first campaign test.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/getting-started.git",
+        "sha": "73618c7dbfd643b26082f1615d52d1de124d9555"
+      },
+      "homepage": "https://github.com/audienti/getting-started",
+      "keywords": [
+        "audienti",
+        "onboarding",
+        "getting-started",
+        "capability-inventory",
+        "gtm"
+      ]
+    },
+    {
+      "name": "offer-research",
+      "description": "Research, validate, and sharpen a B2B offer around a positioning thesis into seven visibility-scoped artifacts (positioning spine, live validation, competitor analysis, signal blueprint, public sales sheet, internal workbook, and campaign draft).",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/offer-research.git",
+        "sha": "28d542add696e8f7156b1f699a70176ca7d36fc7"
+      },
+      "homepage": "https://github.com/audienti/offer-research",
+      "keywords": [
+        "audienti",
+        "offer-research",
+        "positioning",
+        "sales-sheet",
+        "buying-signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "signal-prospect-research",
+      "description": "Research scoped Boolean company and person signals, company fit, and relevant people with sourced evidence.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/signal-research.git",
+        "sha": "a3fa8bb6ae47fece33f9a7514783da36708a33b1"
+      },
+      "homepage": "https://github.com/audienti/signal-research",
+      "keywords": [
+        "audienti",
+        "signals",
+        "prospect-research",
+        "gtm"
+      ]
+    },
+    {
+      "name": "topic-prospect-research",
+      "description": "Find public topic conversations and verify participating prospects against the offer, ICP, and premise.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/topic-research.git",
+        "sha": "faac91f3ceabb3c8800188389959864eb13b094f"
+      },
+      "homepage": "https://github.com/audienti/topic-research",
+      "keywords": [
+        "audienti",
+        "topic-research",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "profile-audience-targeting",
+      "description": "Find and qualify people commenting on or reacting to seed-profile content.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/profile-audience-targeting.git",
+        "sha": "0992f0aa9335eafccd080e667461220b0e1fa5e6"
+      },
+      "homepage": "https://github.com/audienti/profile-audience-targeting",
+      "keywords": [
+        "audienti",
+        "profile-audience",
+        "linkedin",
+        "gtm"
+      ]
+    },
+    {
+      "name": "profile-engagement-targeting",
+      "description": "Find and qualify counterparties of a seed profile's outgoing engagements.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/profile-engagement-targeting.git",
+        "sha": "321b88a239ee94ee9a13aca0561d725f521481bb"
+      },
+      "homepage": "https://github.com/audienti/profile-engagement-targeting",
+      "keywords": [
+        "audienti",
+        "profile-engagement",
+        "linkedin",
+        "gtm"
+      ]
+    },
+    {
+      "name": "prospect-contact-enrichment",
+      "description": "Research direct business contact channels with identity and verification evidence.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/prospect-contact-enrichment.git",
+        "sha": "08e1fcbde88de4c4d517ae23da23511c2709c51c"
+      },
+      "homepage": "https://github.com/audienti/prospect-contact-enrichment",
+      "keywords": [
+        "audienti",
+        "enrichment",
+        "email",
+        "gtm"
+      ]
+    },
+    {
+      "name": "prospect-writing",
+      "description": "Prepare evidence-grounded outreach drafts for Operator review, without sending.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/prospect-writing.git",
+        "sha": "b3be3a43b0259b9f1067fc1c7b4851ebfb22a7d2"
+      },
+      "homepage": "https://github.com/audienti/prospect-writing",
+      "keywords": [
+        "audienti",
+        "outreach",
+        "copywriting",
+        "gtm"
+      ]
+    },
+    {
+      "name": "linkedin-pain-finder",
+      "description": "Find real LinkedIn posts worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/linkedin-pain-finder.git",
+        "sha": "bd446c32e7c904c9e4d7fac54fb4095448d399d9"
+      },
+      "homepage": "https://github.com/audienti/linkedin-pain-finder",
+      "keywords": [
+        "audienti",
+        "linkedin",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "reddit-pain-finder",
+      "description": "Find real Reddit threads worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/reddit-pain-finder.git",
+        "sha": "16036374bb37d42078df10f188695feb2643c578"
+      },
+      "homepage": "https://github.com/audienti/reddit-pain-finder",
+      "keywords": [
+        "audienti",
+        "reddit",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "twitter-signal-finder",
+      "description": "Find real Twitter/X posts worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/twitter-signal-finder.git",
+        "sha": "18817199c902b8316444b0ca1932b4463c5fdcd6"
+      },
+      "homepage": "https://github.com/audienti/twitter-signal-finder",
+      "keywords": [
+        "audienti",
+        "twitter",
+        "x",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "instagram-comment-finder",
+      "description": "Find real Instagram posts and comments worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/instagram-comment-finder.git",
+        "sha": "b9413cbe0d9928733f6e6f56b61652b78261f245"
+      },
+      "homepage": "https://github.com/audienti/instagram-comment-finder",
+      "keywords": [
+        "audienti",
+        "instagram",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "facebook-comment-finder",
+      "description": "Find real Facebook posts and comments worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/facebook-comment-finder.git",
+        "sha": "78832d219bd48b01ae645c3cb82af7f866fe9842"
+      },
+      "homepage": "https://github.com/audienti/facebook-comment-finder",
+      "keywords": [
+        "audienti",
+        "facebook",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "tiktok-comment-finder",
+      "description": "Find real TikTok videos and comments worth engaging now for buyer signal or audience visibility.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/tiktok-comment-finder.git",
+        "sha": "65b6f1b4c2ea92bb43738d52abe3ec87cb46e035"
+      },
+      "homepage": "https://github.com/audienti/tiktok-comment-finder",
+      "keywords": [
+        "audienti",
+        "tiktok",
+        "signals",
+        "gtm"
+      ]
+    },
+    {
+      "name": "plan-loop-executor",
+      "description": "Execute written implementation plans through a controller-owned, test-first task loop.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/plan-loop-executor.git",
+        "sha": "1c0bf9052b0ba1cfefecbd3ca5a85ec189416f8c"
+      },
+      "homepage": "https://github.com/audienti/plan-loop-executor",
+      "keywords": [
+        "audienti",
+        "engineering",
+        "plan-loop"
+      ]
+    },
+    {
+      "name": "development-workflow",
+      "description": "Understand, plan, build, prove, review, and deliver work across languages and environments.",
+      "category": "development",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/development-workflow.git",
+        "sha": "d00e28d1b7473646d808ffbcd9a7876a254cddde"
+      },
+      "homepage": "https://github.com/audienti/development-workflow",
+      "keywords": [
+        "audienti",
+        "engineering",
+        "development-workflow"
+      ]
+    }
+  ]
+}

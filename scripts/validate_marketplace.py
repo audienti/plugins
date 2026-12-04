@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Validate the Audienti marketplace catalogs (Codex and Claude Code)."""
+"""Validate the Audienti marketplace catalogs (Codex, Claude Code, and GrokBot)."""
 
 from __future__ import annotations
 
 import json
+import re
 import sys
 from pathlib import Path
 from urllib.parse import urlparse
@@ -19,6 +20,8 @@ ALLOWED_AUTHENTICATION = {
     "ON_INSTALL",
     "ON_USE",
 }
+
+HEX_SHA_RE = re.compile(r"^[0-9a-f]{40}$")
 
 
 def fail(message: str) -> None:
@@ -79,10 +82,6 @@ def validate_claude_catalog(repo_root: Path, codex_names: set[str]) -> int:
             return 1
         seen_names.add(name)
 
-        if name not in codex_names:
-            fail(f"{name}: listed in the Claude Code catalog but not the Codex catalog")
-            return 1
-
         source = plugin.get("source")
         if isinstance(source, str):
             if not source:
@@ -115,8 +114,93 @@ def validate_claude_catalog(repo_root: Path, codex_names: set[str]) -> int:
             fail(f"{name}: description must be a non-empty string")
             return 1
 
+    if seen_names != codex_names:
+        extra = sorted(seen_names - codex_names)
+        missing = sorted(codex_names - seen_names)
+        fail(f"Claude Code vs Codex catalog mismatch: extra={extra}, missing={missing}")
+        return 1
+
     print(f"Claude Code catalog valid: {catalog_path}")
     print(f"Claude Code plugin entries: {len(plugins)}")
+    return 0
+
+
+def validate_grok_catalog(repo_root: Path, codex_names: set[str]) -> int:
+    catalog_path = repo_root / ".grok-plugin" / "marketplace.json"
+
+    try:
+        catalog = json.loads(catalog_path.read_text(encoding="utf-8"))
+    except FileNotFoundError:
+        fail(f"missing GrokBot catalog: {catalog_path}")
+        return 1
+    except json.JSONDecodeError as exc:
+        fail(f"invalid JSON in {catalog_path}: {exc}")
+        return 1
+
+    if catalog.get("name") != "audienti":
+        fail("GrokBot marketplace name must be 'audienti'")
+        return 1
+
+    owner = catalog.get("owner")
+    if not isinstance(owner, dict) or not isinstance(owner.get("name"), str) or not owner.get("name"):
+        fail("GrokBot marketplace owner.name must be a non-empty string")
+        return 1
+
+    plugins = catalog.get("plugins")
+    if not isinstance(plugins, list):
+        fail("GrokBot marketplace plugins must be an array")
+        return 1
+
+    seen_names: set[str] = set()
+
+    for index, plugin in enumerate(plugins):
+        if not isinstance(plugin, dict):
+            fail(f"grok plugins[{index}] must be an object")
+            return 1
+
+        name = plugin.get("name")
+        if not isinstance(name, str) or not name:
+            fail(f"grok plugins[{index}].name must be a non-empty string")
+            return 1
+
+        if name in seen_names:
+            fail(f"duplicate GrokBot plugin entry: {name}")
+            return 1
+        seen_names.add(name)
+
+        source = plugin.get("source")
+        if not isinstance(source, dict):
+            fail(f"{name}: grok source must be an object")
+            return 1
+        if source.get("source") != "url":
+            fail(f"{name}: grok source.source must be 'url'")
+            return 1
+        if not is_valid_git_repo_url(source.get("url")):
+            fail(f"{name}: grok source.url must be an absolute https git repository URL ending in .git")
+            return 1
+        sha = source.get("sha")
+        if not isinstance(sha, str) or not HEX_SHA_RE.match(sha):
+            fail(f"{name}: grok source.sha must be a 40-character lowercase hex commit SHA")
+            return 1
+
+        description = plugin.get("description")
+        if not isinstance(description, str) or not description.strip():
+            fail(f"{name}: grok description must be a non-empty string")
+            return 1
+
+        category = plugin.get("category")
+        if not isinstance(category, str) or not category.strip():
+            fail(f"{name}: grok category must be a non-empty string")
+            return 1
+
+    if seen_names != codex_names:
+        extra = sorted(seen_names - codex_names)
+        missing = sorted(codex_names - seen_names)
+        fail(f"GrokBot vs Codex catalog mismatch: extra={extra}, missing={missing}")
+        return 1
+
+    print(f"GrokBot catalog valid: {catalog_path}")
+    print(f"GrokBot plugin entries: {len(plugins)}")
     return 0
 
 
@@ -193,7 +277,9 @@ def main() -> int:
 
     print(f"Marketplace valid: {marketplace_path}")
     print(f"Plugin entries: {len(plugins)}")
-    return validate_claude_catalog(repo_root, seen_names)
+    if validate_claude_catalog(repo_root, seen_names) != 0:
+        return 1
+    return validate_grok_catalog(repo_root, seen_names)
 
 
 if __name__ == "__main__":
