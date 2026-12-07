@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — LinkedIn profile audit
+
+- Added `linkedin-profile-audit` for Claude Code, Codex, and GrokBot. Give the agent a profile URL and an ideal customer profile to get prioritized edits grounded in the visible profile.
+
 ## 2026-12-04 — Standard plugin cleanup and GrokBot marketplace support
 
 - Added `.grok-plugin/marketplace.json` with pinned 40-character commit SHAs and `.grok-plugin/plugin.json` across all 16 standard plugins, plus `scripts/sync_grok_shas.py` and 3-way validation in `scripts/validate_marketplace.py`.

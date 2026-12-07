@@ -27,6 +27,15 @@
       "category": "Sales"
     },
     {
+      "name": "linkedin-profile-audit",
+      "source": {
+        "source": "github",
+        "repo": "audienti/linkedin-profile-audit"
+      },
+      "description": "Audit a personal LinkedIn profile against an ideal customer profile and return up to three evidence-backed edits with replacement copy or a specific next action.",
+      "category": "Sales"
+    },
+    {
       "name": "signal-prospect-research",
       "source": {
         "source": "github",

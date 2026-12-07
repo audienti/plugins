@@ -34,9 +34,9 @@ Add `https://github.com/audienti/plugins` as a plugin marketplace (`.grok-plugin
 
 Connected Audienti agents (`https://app.audienti.com/llms.txt`) can also pull core governed skill briefs directly via `audienti skills list --json` and `audienti skills show <id> --json`.
 
-## Published plugins (16)
+## Published plugins (17)
 
-All 16 plugins are public and listed identically across Claude Code, Codex, and GrokBot.
+All 17 plugins are public and listed identically across Claude Code, Codex, and GrokBot.
 
 ### Core Audienti GTM
 
@@ -44,6 +44,7 @@ All 16 plugins are public and listed identically across Claude Code, Codex, and 
 |---|---|---|
 | `getting-started` | Onboarding + standalone `agent-capability-inventory` skill for connected Audienti agents. | [audienti/getting-started](https://github.com/audienti/getting-started) |
 | `offer-research` | Researches and validates a B2B offer into 7 visibility-scoped artifacts (positioning spine, live validation, competitors, signal blueprint, sales sheet, workbook, campaign draft). | [audienti/offer-research](https://github.com/audienti/offer-research) |
+| `linkedin-profile-audit` | Reviews a personal LinkedIn profile for the buyer you want to reach and recommends up to three specific edits. | [audienti/linkedin-profile-audit](https://github.com/audienti/linkedin-profile-audit) |
 | `signal-prospect-research` | Researches scoped Boolean company/person signals, company fit, and relevant people with sourced evidence. | [audienti/signal-research](https://github.com/audienti/signal-research) |
 | `topic-prospect-research` | Finds public topic conversations and verifies participating prospects against the offer, ICP, and premise. | [audienti/topic-research](https://github.com/audienti/topic-research) |
 | `profile-audience-targeting` | Finds and qualifies people commenting on or reacting to seed-profile content. | [audienti/profile-audience-targeting](https://github.com/audienti/profile-audience-targeting) |
