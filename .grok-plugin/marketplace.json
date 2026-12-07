@@ -43,21 +43,39 @@
       ]
     },
     {
-      "name": "linkedin-profile-audit",
-      "description": "Audit a personal LinkedIn profile against an ideal customer profile and return up to three evidence-backed edits with replacement copy or a specific next action.",
-      "category": "sales",
+      "name": "linkedin-personal-branding",
+      "description": "Review a member profile against an ICP, analyze activity, and rewrite the headline, About and Featured. The full personal kit adds eight assets and 60 posts.",
+      "category": "marketing",
       "source": {
         "source": "url",
-        "url": "https://github.com/audienti/linkedin-profile-audit.git",
-        "sha": "5c8ed32256ef65fe8f6aec9d92398c30a270b3ab"
+        "url": "https://github.com/audienti/linkedin-personal-branding.git",
+        "sha": "3733e88fd9f79692d7b01144f3e584f8594bc9d1"
       },
-      "homepage": "https://github.com/audienti/linkedin-profile-audit",
+      "homepage": "https://github.com/audienti/linkedin-personal-branding",
       "keywords": [
         "audienti",
         "linkedin",
-        "profile-audit",
-        "positioning",
-        "icp"
+        "personal-branding",
+        "icp",
+        "content-strategy"
+      ]
+    },
+    {
+      "name": "linkedin-company-branding",
+      "description": "Review a company page against an ICP, analyze its feed and employee amplification, and rewrite the page. The full company kit adds four flagships and a 60-day plan.",
+      "category": "marketing",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/linkedin-company-branding.git",
+        "sha": "4adc073e3d90d287f8e667088cde90865bb44c3c"
+      },
+      "homepage": "https://github.com/audienti/linkedin-company-branding",
+      "keywords": [
+        "audienti",
+        "linkedin",
+        "company-branding",
+        "icp",
+        "content-strategy"
       ]
     },
     {

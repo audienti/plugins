@@ -29,16 +29,28 @@
       "category": "Sales"
     },
     {
-      "name": "linkedin-profile-audit",
+      "name": "linkedin-personal-branding",
       "source": {
         "source": "url",
-        "url": "https://github.com/audienti/linkedin-profile-audit.git"
+        "url": "https://github.com/audienti/linkedin-personal-branding.git"
       },
       "policy": {
         "installation": "AVAILABLE",
         "authentication": "ON_INSTALL"
       },
-      "category": "Sales"
+      "category": "Marketing"
+    },
+    {
+      "name": "linkedin-company-branding",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/linkedin-company-branding.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Marketing"
     },
     {
       "name": "signal-prospect-research",

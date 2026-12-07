@@ -27,13 +27,22 @@
       "category": "Sales"
     },
     {
-      "name": "linkedin-profile-audit",
+      "name": "linkedin-personal-branding",
       "source": {
         "source": "github",
-        "repo": "audienti/linkedin-profile-audit"
+        "repo": "audienti/linkedin-personal-branding"
       },
-      "description": "Audit a personal LinkedIn profile against an ideal customer profile and return up to three evidence-backed edits with replacement copy or a specific next action.",
-      "category": "Sales"
+      "description": "Review a member profile against an ICP, analyze activity, and rewrite the headline, About and Featured. The full personal kit adds eight assets and 60 posts.",
+      "category": "Marketing"
+    },
+    {
+      "name": "linkedin-company-branding",
+      "source": {
+        "source": "github",
+        "repo": "audienti/linkedin-company-branding"
+      },
+      "description": "Review a company page against an ICP, analyze its feed and employee amplification, and rewrite the page. The full company kit adds four flagships and a 60-day plan.",
+      "category": "Marketing"
     },
     {
       "name": "signal-prospect-research",
