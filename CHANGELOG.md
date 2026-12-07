@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-07 — LinkedIn personal and company branding
+
+- The marketplace now points to the original personal and company branding plugins. Each accepts a LinkedIn URL and an ICP and includes the V10 audit and rewrite workflow. These entries supersede the standalone profile audit.
+
 ## 2026-12-07 — LinkedIn profile audit
 
 - Added `linkedin-profile-audit` for Claude Code, Codex, and GrokBot. Give the agent a profile URL and an ideal customer profile to get prioritized edits grounded in the visible profile.
