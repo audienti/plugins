@@ -43,6 +43,24 @@
       ]
     },
     {
+      "name": "linkedin-profile-audit",
+      "description": "Audit a personal LinkedIn profile against an ideal customer profile and return up to three evidence-backed edits with replacement copy or a specific next action.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/linkedin-profile-audit.git",
+        "sha": "5c8ed32256ef65fe8f6aec9d92398c30a270b3ab"
+      },
+      "homepage": "https://github.com/audienti/linkedin-profile-audit",
+      "keywords": [
+        "audienti",
+        "linkedin",
+        "profile-audit",
+        "positioning",
+        "icp"
+      ]
+    },
+    {
       "name": "signal-prospect-research",
       "description": "Research scoped Boolean company and person signals, company fit, and relevant people with sourced evidence.",
       "category": "sales",
