@@ -301,38 +301,6 @@
         "signals",
         "gtm"
       ]
-    },
-    {
-      "name": "plan-loop-executor",
-      "description": "Execute written implementation plans through a controller-owned, test-first task loop.",
-      "category": "development",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/audienti/plan-loop-executor.git",
-        "sha": "1c0bf9052b0ba1cfefecbd3ca5a85ec189416f8c"
-      },
-      "homepage": "https://github.com/audienti/plan-loop-executor",
-      "keywords": [
-        "audienti",
-        "engineering",
-        "plan-loop"
-      ]
-    },
-    {
-      "name": "development-workflow",
-      "description": "Understand, plan, build, prove, review, and deliver work across languages and environments.",
-      "category": "development",
-      "source": {
-        "source": "url",
-        "url": "https://github.com/audienti/development-workflow.git",
-        "sha": "d00e28d1b7473646d808ffbcd9a7876a254cddde"
-      },
-      "homepage": "https://github.com/audienti/development-workflow",
-      "keywords": [
-        "audienti",
-        "engineering",
-        "development-workflow"
-      ]
     }
   ]
 }

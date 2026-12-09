@@ -160,24 +160,6 @@
       },
       "description": "Find real TikTok videos and comments worth engaging now for buyer signal or audience visibility.",
       "category": "Sales"
-    },
-    {
-      "name": "plan-loop-executor",
-      "source": {
-        "source": "github",
-        "repo": "audienti/plan-loop-executor"
-      },
-      "description": "Execute written implementation plans through a controller-owned, test-first task loop.",
-      "category": "Engineering"
-    },
-    {
-      "name": "development-workflow",
-      "source": {
-        "source": "github",
-        "repo": "audienti/development-workflow"
-      },
-      "description": "Understand, plan, build, prove, review, and deliver work across languages and environments.",
-      "category": "Engineering"
     }
   ]
 }
