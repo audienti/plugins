@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 — Engineering plugins moved to the private dev marketplace
+
+- Removed `development-workflow` and `plan-loop-executor` from the Claude Code, Codex, and GrokBot catalogs. Both are Audienti engineering plugins and now ship from the private `audienti/dev-plugins` marketplace. This public catalog lists go-to-market plugins only.
+
 ## 2026-12-09 — Audienti methodology
 
 - Added `audienti-methodology` 0.2.0 (`audienti/audienti-methodology`) to the Claude Code, Codex, and GrokBot catalogs. It plans campaigns as GTM experiments and learns from informant, champion and buyer conversations.

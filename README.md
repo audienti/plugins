@@ -34,9 +34,9 @@ Add `https://github.com/audienti/plugins` as a plugin marketplace (`.grok-plugin
 
 Connected Audienti agents (`https://app.audienti.com/llms.txt`) can also pull core governed skill briefs directly via `audienti skills list --json` and `audienti skills show <id> --json`.
 
-## Published plugins (19)
+## Published plugins (17)
 
-All 19 plugins are public and listed identically across Claude Code, Codex, and GrokBot.
+All 17 plugins are public and listed identically across Claude Code, Codex, and GrokBot.
 
 ### Core Audienti GTM
 
@@ -64,13 +64,6 @@ All 19 plugins are public and listed identically across Claude Code, Codex, and 
 | `instagram-comment-finder` | Finds real Instagram posts and comments worth engaging now for buyer signal or audience visibility. | [audienti/instagram-comment-finder](https://github.com/audienti/instagram-comment-finder) |
 | `facebook-comment-finder` | Finds real Facebook posts and comments worth engaging now for buyer signal or audience visibility. | [audienti/facebook-comment-finder](https://github.com/audienti/facebook-comment-finder) |
 | `tiktok-comment-finder` | Finds real TikTok videos and comments worth engaging now for buyer signal or audience visibility. | [audienti/tiktok-comment-finder](https://github.com/audienti/tiktok-comment-finder) |
-
-### Engineering
-
-| Plugin | What it does | Source |
-|---|---|---|
-| `plan-loop-executor` | Executes written implementation plans through a controller-owned, test-first task loop. | [audienti/plan-loop-executor](https://github.com/audienti/plan-loop-executor) |
-| `development-workflow` | Portable development methodology across languages and environments. | [audienti/development-workflow](https://github.com/audienti/development-workflow) |
 
 ## Maintainer workflow
 
