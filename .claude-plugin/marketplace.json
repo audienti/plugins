@@ -97,6 +97,42 @@
       },
       "description": "Plan experiments and learn from prospect conversations using the Audienti methodology.",
       "category": "Sales"
+    },
+    {
+      "name": "prospect-contact-enrichment",
+      "category": "Sales",
+      "source": {
+        "source": "github",
+        "repo": "audienti/prospect-contact-enrichment"
+      },
+      "description": "Research direct business contact channels with evidence and verification status."
+    },
+    {
+      "name": "prospect-planning",
+      "source": {
+        "source": "github",
+        "repo": "audienti/prospect-planning"
+      },
+      "description": "Choose the next prospect action aligned with the experiment approach.",
+      "category": "Sales"
+    },
+    {
+      "name": "prospect-cadence",
+      "source": {
+        "source": "github",
+        "repo": "audienti/prospect-cadence"
+      },
+      "description": "Calculate cross-channel timing independently of action selection.",
+      "category": "Sales"
+    },
+    {
+      "name": "prospect-writing",
+      "source": {
+        "source": "github",
+        "repo": "audienti/prospect-writing"
+      },
+      "description": "Prepare evidence-grounded outreach drafts for Operator review.",
+      "category": "Sales"
     }
   ]
 }
