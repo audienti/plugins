@@ -27,6 +27,15 @@
       "category": "Sales"
     },
     {
+      "name": "audienti-methodology",
+      "source": {
+        "source": "github",
+        "repo": "audienti/audienti-methodology"
+      },
+      "description": "Plan Audienti campaigns as disciplined GTM experiments and learn from informant, champion and buyer conversations.",
+      "category": "Sales"
+    },
+    {
       "name": "linkedin-personal-branding",
       "source": {
         "source": "github",

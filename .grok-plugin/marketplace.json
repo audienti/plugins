@@ -43,6 +43,25 @@
       ]
     },
     {
+      "name": "audienti-methodology",
+      "description": "Plan Audienti campaigns as disciplined GTM experiments and learn from informant, champion and buyer conversations.",
+      "category": "sales",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/audienti/audienti-methodology.git",
+        "sha": "a8699308f565154bf3af413ebd26b6e662286a7c"
+      },
+      "homepage": "https://github.com/audienti/audienti-methodology",
+      "keywords": [
+        "audienti",
+        "methodology",
+        "campaigns",
+        "gtm-experiments",
+        "informant-champion-buyer",
+        "gtm"
+      ]
+    },
+    {
       "name": "linkedin-personal-branding",
       "description": "Review a member profile against an ICP, analyze activity, and rewrite the headline, About and Featured. The full personal kit adds eight assets and 60 posts.",
       "category": "marketing",

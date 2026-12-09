@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-09 — Audienti methodology
+
+- Added `audienti-methodology` 0.2.0 (`audienti/audienti-methodology`) to the Claude Code, Codex, and GrokBot catalogs. It plans campaigns as GTM experiments and learns from informant, champion and buyer conversations.
+
 ## 2026-12-07 — LinkedIn personal and company branding
 
 - The marketplace now points to the original personal and company branding plugins. Each accepts a LinkedIn URL and an ICP and includes the V10 audit and rewrite workflow. These entries supersede the standalone profile audit.
